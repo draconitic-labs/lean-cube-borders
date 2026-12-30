@@ -75,7 +75,7 @@ For the height test, form the set $R$ of all smaller-to-larger **root** ratios o
 
 ## Changing the exponent
 
-A separate [theorem](CubeBorder/Both.lean) holds without a size bound. If the $k$th powers of sixteen distinct nonnegative integers form a magic square, choose a different positive integer exponent $m$. Suppose the outside rows and the middle columns at power $m$ all sum to $s$. **The diagonal sums then have different absolute deviations from $s$.** In particular a fixed arrangement cannot be magic at two positive exponents.
+A separate [theorem](CubeBorder/Both.lean) holds without a size bound. If the $k$th powers of sixteen distinct nonnegative integers form a magic square, choose a different positive integer exponent $m$. Suppose the outside rows and the middle columns at power $m$ all sum to $s$. **The diagonal sums then have different absolute deviations from $s$.** In particular a fixed arrangement cannot be magic at two positive exponents. For exponents 1 and 2, [Luke Pebody and Jean-Claude Rosa](http://www.multimagie.com/English/SmallestBi.htm) proved in 2004 that no 4×4 bimagic square of distinct integers exists.
 
 Indeed, equal diagonal sums would preserve the pair identity $A+D=F+G$. Diagonal sums adding to $2s$ would preserve $A+B=N+O$. Both are impossible. For [two pairs of distinct roots](CubeBorder/Powers.lean), assume $a<c<d$ and $a^k+b^k=c^k+d^k$. For nonnegative integers $x,y$ put $\Delta_t=y^t-x^t$. Induction gives
 
